@@ -7,7 +7,7 @@ import { colors } from '../theme';
 
 // Play Store: the privacy policy, readable in the app (same text as store/privacy-policy.html).
 // Shop name, address and phone come from the shop's settings, so every shop's copy stays correct.
-export const PRIVACY_EFFECTIVE = '20 November 2026';
+export const PRIVACY_EFFECTIVE = '29 November 2026';
 
 function sections(shopName, contact) {
   return [
@@ -17,8 +17,9 @@ function sections(shopName, contact) {
       'Order details (items, sizes, quantities, prices, delivery or pickup, notes to the shop, order status): when you place an order, to fulfil it, show your order history and keep sales records.',
       'Payment screenshot (optional): only if you pay by Easypaisa or bank transfer and choose to upload one, to confirm your payment. We never receive your PIN, card or bank login.',
       'Order ratings and reviews (optional): when you rate an order. Seen only by shop staff.',
+      'Location (optional): only if you allow it, while the app is open at checkout. Your phone\'s location is sent with your order so the rider can find you and the shop can check you are within its delivery range. It is not tracked in the background, and you can still order without it.',
       'Push notification token and device type: when you allow notifications, to send order updates and shop news.',
-      'The app does not collect your location, contacts, call logs, SMS, microphone audio or advertising ID. Photos are only read when you pick one yourself or take one with the camera.',
+      'The app does not collect your contacts, call logs, SMS, microphone audio or advertising ID, and never uses your location in the background. Photos are only read when you pick one yourself or take one with the camera.',
     ]],
     ['How we use it', [
       'Process, deliver and support your orders, including calling or messaging you about them.',
@@ -27,7 +28,7 @@ function sections(shopName, contact) {
       'Keep the shop\'s sales, stock and accounting records, and keep the service secure.',
     ]],
     ['Who we share it with', [
-      `${shopName} staff see your order and contact details to prepare and deliver it.`,
+      `${shopName} staff, including delivery riders, see your order, contact details and (if shared) location to prepare and deliver it.`,
       'Sialkotians (sialkotians.com), who host and maintain the app\'s server, process the data only to run the service for us.',
       'Expo and Google push services receive your push token and the notification text to deliver notifications.',
       'Authorities, if required by law.',
@@ -48,6 +49,7 @@ function sections(shopName, contact) {
     ['Your choices', [
       'See and edit your details in My account → Edit profile & address.',
       'Turn notifications on or off in your phone\'s settings.',
+      'Allow or deny location for this app in your phone\'s settings. Denying it only means your location isn\'t added to your orders.',
       'Ask us for a copy of your data, a correction, or deletion.',
     ]],
     ['Children', [
